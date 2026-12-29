@@ -1,2 +1,0 @@
-posholnaxui pidoras 
-hohlyatina ////
